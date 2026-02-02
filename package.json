@@ -1,0 +1,20 @@
+{
+  "name": "x402-wordcount-api",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "x402-monetized word count API - $0.01 per request",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": ["x402", "api", "monetization", "word-count"],
+  "author": "justabotx",
+  "license": "MIT",
+  "dependencies": {
+    "@x402/core": "^2.0.0",
+    "@x402/evm": "^2.0.0",
+    "@x402/express": "^2.0.0",
+    "express": "^4.18.2"
+  }
+}
